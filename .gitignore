@@ -1,0 +1,12 @@
+# venvs
+.venv/
+# Python cache
+__pycache__/
+*.pyc
+# coverage & test artifacts
+htmlcov/
+.coverage*
+.pytest_cache/
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rocket-qe-telemetry"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.pytest.ini_options]
+addopts = "-q --strict-markers --maxfail=1 --disable-warnings"
+testpaths = ["tests"]
+markers = [
+  "smoke: critical happy-path checks",
+  "slow: longer-running scenarios"
+]
